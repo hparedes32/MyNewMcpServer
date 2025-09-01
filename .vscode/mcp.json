@@ -1,0 +1,15 @@
+{
+	"servers": {
+		"lunchroulette": {
+            "type": "stdio",
+            "command": "dotnet",
+            "args": [
+                "run",
+                "--project",
+                "C:\\myprojects\\mcp\\MyNewMcpServer\\MyNewMcpServer.csproj"
+            ],
+            "env": {}
+        }
+	},
+	"inputs": []
+}
